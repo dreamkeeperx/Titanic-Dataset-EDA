@@ -87,17 +87,6 @@ Source: the Kaggle competition [Titanic - Machine Learning from Disaster](https:
 - The data is the training part of the Titanic passengers (891 people), not everyone on board.
 - The analysis is descriptive. Differences are compared without statistical tests, and the links found are associations, not proof of cause and effect.
 
-## Project Structure
-
-```
-titanic-eda/
-├── Exploratory-Analysis.ipynb
-├── data/
-│   └── Titanic-Dataset.csv
-├── images/
-├── requirements.txt
-└── README.md
-```
 
 ## How to Run
 
